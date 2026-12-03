@@ -1,0 +1,3 @@
+- Nome do App: Gota
+- Descrição: Aplicativo de monitoramento de consumo de água, com opção de definir horários e intervalo entre notificações, meta de água e tamanho padrão de copo. Tem 3 telas, a principal (hidratação), a de notificações e a de configurações, todas navegáveis entre si
+- Link do Snack: https://snack.expo.dev/@lucas-roberto/gota
